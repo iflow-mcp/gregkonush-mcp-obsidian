@@ -1,5 +1,4 @@
-import { API_BASE_URL, TOKEN } from './config'
-import type { RequestHandlerExtra } from '@modelcontextprotocol/sdk/shared/protocol.js'
+import { API_BASE_URL, TOKEN } from './config.js'
 import type { CallToolResult } from '@modelcontextprotocol/sdk/types.js'
 
 type InsertFileArgs = {
@@ -14,7 +13,7 @@ type InsertFileArgs = {
   'Create-Target-If-Missing'?: 'true' | 'false'
 }
 
-export const insertFile = async (args: InsertFileArgs, _extra: RequestHandlerExtra): Promise<CallToolResult> => {
+export const insertFile = async (args: InsertFileArgs): Promise<CallToolResult> => {
   const {
     filename,
     Operation,

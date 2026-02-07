@@ -1,14 +1,15 @@
+#!/usr/bin/env node
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { z } from 'zod'
-import { getActiveFile } from './tools/get-active-file.ts'
-import { deleteActiveFile } from './tools/delete-active-file.ts'
-import { insertActiveFile } from './tools/insert-active-file.ts'
-import { insertFile } from './tools/insert-file.ts'
-import { appendActiveFile } from './tools/append-active-file.ts'
-import { openFile } from './tools/open-file.ts'
-import { listFiles } from './tools/list-files.ts'
-import { searchSimple } from './tools/search-simple.ts'
+import { getActiveFile } from './tools/get-active-file.js'
+import { deleteActiveFile } from './tools/delete-active-file.js'
+import { insertActiveFile } from './tools/insert-active-file.js'
+import { insertFile } from './tools/insert-file.js'
+import { appendActiveFile } from './tools/append-active-file.js'
+import { openFile } from './tools/open-file.js'
+import { listFiles } from './tools/list-files.js'
+import { searchSimple } from './tools/search-simple.js'
 
 const server = new McpServer({
   name: 'Obsidian server',

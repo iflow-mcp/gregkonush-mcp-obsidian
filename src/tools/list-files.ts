@@ -1,8 +1,7 @@
 import type { CallToolResult } from '@modelcontextprotocol/sdk/types.js'
-import type { RequestHandlerExtra } from '@modelcontextprotocol/sdk/shared/protocol.js'
-import { API_BASE_URL, TOKEN } from './config'
+import { API_BASE_URL, TOKEN } from './config.js'
 
-export const listFiles = async (args: { directory: string }, _extra: RequestHandlerExtra): Promise<CallToolResult> => {
+export const listFiles = async (args: { directory: string }): Promise<CallToolResult> => {
   const response = await fetch(`${API_BASE_URL}/vault/${args.directory}`, {
     headers: {
       Authorization: `Bearer ${TOKEN}`,

@@ -1,17 +1,1 @@
-{
-  "name": "mcp-obsidian",
-  "module": "index.ts",
-  "type": "module",
-  "license": "MIT",
-  "devDependencies": {
-    "@biomejs/biome": "^1.9.4",
-    "@types/bun": "latest",
-    "dotenv": "^16.4.7"
-  },
-  "peerDependencies": {
-    "typescript": "^5"
-  },
-  "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.6.1"
-  }
-}
+{"name": "@iflow-mcp/gregkonush-mcp-obsidian", "version": "1.0.0", "type": "module", "license": "MIT", "main": "build/index.js", "bin": {"iflow-mcp_gregkonush-mcp-obsidian": "build/index.js"}, "scripts": {"build": "tsc", "start": "node build/index.js"}, "devDependencies": {"@biomejs/biome": "^1.9.4", "@types/bun": "latest", "@types/node": "^20.0.0", "typescript": "^5"}, "dependencies": {"@modelcontextprotocol/sdk": "^1.6.1", "dotenv": "^16.4.7"}}

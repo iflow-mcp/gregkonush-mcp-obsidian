@@ -1,11 +1,7 @@
 import type { CallToolResult } from '@modelcontextprotocol/sdk/types.js'
-import { API_BASE_URL, TOKEN } from './config'
-import type { RequestHandlerExtra } from '@modelcontextprotocol/sdk/shared/protocol.js'
+import { API_BASE_URL, TOKEN } from './config.js'
 
-export const searchSimple = async (
-  args: { query: string; contextLength: number },
-  _extra: RequestHandlerExtra,
-): Promise<CallToolResult> => {
+export const searchSimple = async (args: { query: string; contextLength: number }): Promise<CallToolResult> => {
   const { query, contextLength } = args
 
   // Build URL with query parameters

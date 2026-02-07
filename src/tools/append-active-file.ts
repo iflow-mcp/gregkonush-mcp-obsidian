@@ -1,11 +1,7 @@
-import type { RequestHandlerExtra } from '@modelcontextprotocol/sdk/shared/protocol.js'
-import { API_BASE_URL, TOKEN } from './config'
 import type { CallToolResult } from '@modelcontextprotocol/sdk/types.js'
+import { API_BASE_URL, TOKEN } from './config.js'
 
-export const appendActiveFile = async (
-  args: { content: string },
-  _extra: RequestHandlerExtra,
-): Promise<CallToolResult> => {
+export const appendActiveFile = async (args: { content: string }): Promise<CallToolResult> => {
   const { content } = args
   const response = await fetch(`${API_BASE_URL}/active`, {
     headers: {

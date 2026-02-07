@@ -1,8 +1,7 @@
-import { API_BASE_URL, TOKEN } from './config'
-import type { RequestHandlerExtra } from '@modelcontextprotocol/sdk/shared/protocol.js'
+import { API_BASE_URL, TOKEN } from './config.js'
 import type { CallToolResult } from '@modelcontextprotocol/sdk/types.js'
 
-export const openFile = async (args: { filename: string }, _extra: RequestHandlerExtra): Promise<CallToolResult> => {
+export const openFile = async (args: { filename: string }): Promise<CallToolResult> => {
   const { filename } = args
   const response = await fetch(`${API_BASE_URL}/open/${filename}`, {
     method: 'POST',
